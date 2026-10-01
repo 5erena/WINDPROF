@@ -14,7 +14,7 @@ WINDPROF ingests scanning and profiling Doppler lidar, radar wind profiler, soni
 
 ## Scientific reference
 
-Lipari, S., et al. (2026). *A Multi-Instrument Framework for Boundary Layer Wind and Turbulence Profiling.* Atmospheric Measurement Techniques (in preparation).
+Lipari, S., et al. (2026). *A Multi-Instrument Framework for Boundary Layer Wind and Turbulence Profiling.* Atmospheric Measurement Techniques (Manuscript submitted for publication).
 
 Methods are cited inline in the code where they are used.
 
