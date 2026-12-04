@@ -68,8 +68,9 @@ LOCATION_CONFIG = {
             # direction, while the sonic paths at the other sites add theirs to
             # the direction and rotate the opposite way.
             # z02: the declination was entered at the instrument with the wrong
-            # sign, so the residual is twice the declination.
-            'z02': 28,
+            # sign, so the input reads about twice the declination counterclockwise
+            # of true north, and a negative value here removes that.
+            'z02': -28,
             'z03': 0,
             'z04': 0
         },
