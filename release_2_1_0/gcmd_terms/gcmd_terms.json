@@ -1,0 +1,119 @@
+{
+ "version": "25.3",
+ "keywords_vocabulary": "GCMDSK:GCMD Science Keywords Version 25.3",
+ "platform": "Land-based Platforms > Permanent Land Sites > COASTAL STATIONS > COASTAL STATIONS",
+ "platform_vocabulary": "GCMD Platforms Version 25.3",
+ "instrument_vocabulary": "GCMD Instruments Version 25.3",
+ "science": {
+  "nant": [
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND VELOCITY/SPEED PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND DIRECTION PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND DYNAMICS > VERTICAL WIND VELOCITY/SPEED",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PLANETARY BOUNDARY LAYER > PLANETARY BOUNDARY LAYER TURBULENCE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC PRESSURE > SURFACE PRESSURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR INDICATORS > HUMIDITY > RELATIVE HUMIDITY",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > PRECIPITATION AMOUNT"
+  ],
+  "bloc": [
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND VELOCITY/SPEED PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND DIRECTION PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND DYNAMICS > VERTICAL WIND VELOCITY/SPEED",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PLANETARY BOUNDARY LAYER > PLANETARY BOUNDARY LAYER TURBULENCE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC PRESSURE > SURFACE PRESSURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR INDICATORS > HUMIDITY > RELATIVE HUMIDITY",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > PRECIPITATION AMOUNT"
+  ],
+  "caco": [
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND VELOCITY/SPEED PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND DIRECTION PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND DYNAMICS > VERTICAL WIND VELOCITY/SPEED",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PLANETARY BOUNDARY LAYER > PLANETARY BOUNDARY LAYER TURBULENCE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC PRESSURE > SURFACE PRESSURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR INDICATORS > HUMIDITY > RELATIVE HUMIDITY",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PRECIPITATION > PRECIPITATION AMOUNT"
+  ],
+  "rhod": [
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND VELOCITY/SPEED PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND PROFILES > WIND DIRECTION PROFILES",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WINDS > WIND DYNAMICS > VERTICAL WIND VELOCITY/SPEED",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > PLANETARY BOUNDARY LAYER > PLANETARY BOUNDARY LAYER TURBULENCE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC TEMPERATURE > SURFACE TEMPERATURE > AIR TEMPERATURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC PRESSURE > SURFACE PRESSURE",
+   "GCMDSK:EARTH SCIENCE > ATMOSPHERE > ATMOSPHERIC WATER VAPOR > WATER VAPOR INDICATORS > HUMIDITY > RELATIVE HUMIDITY"
+  ]
+ },
+ "instruments": {
+  "nant.lidar.z01.a0": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Lidar/Laser Sounders > LIDAR > Light Detection and Ranging"
+  ],
+  "nant.lidar.z02.a0": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Lidar/Laser Sounders > LIDAR > Light Detection and Ranging"
+  ],
+  "nant.lidar.z03.00": [
+   "Earth Remote Sensing Instruments > Passive Remote Sensing > Profilers/Sounders > WindCube > Leosphere WindCube"
+  ],
+  "nant.met.z02.a0": [
+   "In Situ/Laboratory Instruments > Current/Wind Meters > SONIC ANEMOMETER > SONIC ANEMOMETER"
+  ],
+  "nant.rwp.z01.00": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Radar Sounders > RWP915 > 915-MHz Radar Wind Profiler and Radio Acoustic Sounding System"
+  ],
+  "nant.met.z05.c1": [
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > Thermometers > THERMOMETERS > THERMOMETERS",
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > HUMIDITY SENSORS > HUMIDITY SENSORS",
+   "In Situ/Laboratory Instruments > Pressure/Height Meters > BAROMETERS > BAROMETERS",
+   "In Situ/Laboratory Instruments > Gauges > RAIN GAUGES > RAIN GAUGES"
+  ],
+  "bloc.lidar.z01.a0": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Lidar/Laser Sounders > LIDAR > Light Detection and Ranging"
+  ],
+  "bloc.lidar.z03.00": [
+   "Earth Remote Sensing Instruments > Passive Remote Sensing > Profilers/Sounders > WindCube > Leosphere WindCube"
+  ],
+  "bloc.rwp.z01.00": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Radar Sounders > RWP915 > 915-MHz Radar Wind Profiler and Radio Acoustic Sounding System"
+  ],
+  "bloc.met.z01.c1": [
+   "In Situ/Laboratory Instruments > Current/Wind Meters > ANEMOMETERS > ANEMOMETERS",
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > Thermometers > THERMOMETERS > THERMOMETERS",
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > HUMIDITY SENSORS > HUMIDITY SENSORS",
+   "In Situ/Laboratory Instruments > Pressure/Height Meters > BAROMETERS > BAROMETERS",
+   "In Situ/Laboratory Instruments > Gauges > RAIN GAUGES > RAIN GAUGES"
+  ],
+  "caco.lidar.z01.00": [
+   "Earth Remote Sensing Instruments > Passive Remote Sensing > Profilers/Sounders > WindCube > Leosphere WindCube"
+  ],
+  "caco.lidar.z02.a0": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Lidar/Laser Sounders > LIDAR > Light Detection and Ranging"
+  ],
+  "caco.sonic.z01.c1": [
+   "In Situ/Laboratory Instruments > Current/Wind Meters > SONIC ANEMOMETER > SONIC ANEMOMETER"
+  ],
+  "caco.sonic.z02.c1": [
+   "In Situ/Laboratory Instruments > Current/Wind Meters > SONIC ANEMOMETER > SONIC ANEMOMETER"
+  ],
+  "caco.met.z01.00": [
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > Thermometers > THERMOMETERS > THERMOMETERS",
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > HUMIDITY SENSORS > HUMIDITY SENSORS",
+   "In Situ/Laboratory Instruments > Pressure/Height Meters > BAROMETERS > BAROMETERS",
+   "In Situ/Laboratory Instruments > Gauges > RAIN GAUGES > RAIN GAUGES"
+  ],
+  "rhod.lidar.z01.a0": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Lidar/Laser Sounders > LIDAR > Light Detection and Ranging"
+  ],
+  "rhod.lidar.z03.00": [
+   "Earth Remote Sensing Instruments > Active Remote Sensing > Profilers/Sounders > Lidar/Laser Sounders > LIDAR > Light Detection and Ranging"
+  ],
+  "rhod.sonic.z01.c1": [
+   "In Situ/Laboratory Instruments > Current/Wind Meters > SONIC ANEMOMETER > SONIC ANEMOMETER"
+  ],
+  "rhod.met.z01.a0": [
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > Thermometers > THERMOMETERS > THERMOMETERS",
+   "In Situ/Laboratory Instruments > Temperature/Humidity Sensors > HUMIDITY SENSORS > HUMIDITY SENSORS",
+   "In Situ/Laboratory Instruments > Pressure/Height Meters > BAROMETERS > BAROMETERS"
+  ]
+ }
+}

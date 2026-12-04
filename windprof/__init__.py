@@ -3,4 +3,4 @@
 See the top-level README for an overview.
 """
 
-__version__ = "2.0.0"
+__version__ = "2.1.0"

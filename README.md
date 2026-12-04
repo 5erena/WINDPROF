@@ -101,6 +101,10 @@ One NetCDF file per site and day, `{site}.windprof.z01.c1.{YYYYMMDD}.000000.nc`,
 
 Merged fields carry quality flags (`qc_*_merged`) with values 0 = good, 1 = suspect, 2 = bad, 3 = no value (no measurement, or rejected by instrument quality control). Missing values are −9999.
 
+## Data release 2.1.0
+
+The files on the Wind Data Hub are version 2.1.0, and they are made in two stages. This package writes the daily files. The script in [`release_2_1_0/`](release_2_1_0/) then updates them: it brings their metadata to WDH Data Standards v3.0 and corrects the quality flags. Files written by the package alone do not have those changes. In the 2.1.0 files the merged flags read 0 = good, 1 = indeterminate, 2 = bad, 3 = missing.
+
 ## Data quality and corrections
 
 All wind directions are reported in the true-north meteorological convention. Site- and instrument-specific azimuth and vertical-velocity sign corrections are set in `config.py`, and their derivation is described in the manuscript. Known limitations of the archived product are listed in the data quality note distributed with each dataset on the [DOE Wind Data Hub](https://wdh.energy.gov/ds/wfip3/).

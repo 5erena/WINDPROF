@@ -10,4 +10,5 @@ dependencies:
   - matplotlib>=3.6
   - netcdf4>=1.6
   - openpyxl>=3.0
+  - h5py  # release_2_1_0/ only
   - pytest
